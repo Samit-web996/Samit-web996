@@ -4,6 +4,6 @@
   <rect width="920" height="118" fill="#0c1412"/>
   <path d="M815 0H920V118H815Z" fill="url(#dots)" opacity=".13"/>
   <path d="M0 0H920" stroke="#70f5a3" stroke-width="3"/>
-  <text x="35" y="63" fill="#dbf5e7" font-size="47" font-weight="800">Selected work</text><text x="37" y="94" fill="#dbf5e7" font-size="23" font-weight="400">Infrastructure, delivery, application development &amp; growth</text>
+  <text x="35" y="63" fill="#dbf5e7" font-size="47" font-weight="800">Selected work</text><text x="37" y="94" fill="#dbf5e7" font-size="20" font-weight="400">Full-stack apps for travel, education, news, hospitality &amp; commerce</text>
   <rect x=".5" y=".5" width="919" height="117" fill="none" stroke="#294737"/>
 </svg>

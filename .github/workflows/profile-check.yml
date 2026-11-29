@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   check-profile:
-    if: github.repository == 'Bobby-revaspark/Bobby-revaspark' && github.ref_name == github.event.repository.default_branch
+    if: github.repository == 'Samit-web996/Samit-web996' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -67,5 +67,5 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --author="Bhumit Bhasneiya <${PROFILE_OWNER_ID}+${PROFILE_OWNER}@users.noreply.github.com>" -m "Record automated profile check"
+          git commit --author="Samit Raj <${PROFILE_OWNER_ID}+${PROFILE_OWNER}@users.noreply.github.com>" -m "Record automated profile check"
           git push origin "HEAD:${GITHUB_REF_NAME}"

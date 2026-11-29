@@ -1,44 +1,78 @@
-<img src="./assets/hero.svg" width="100%" alt="Bhumit Bhasneiya — Full Stack Software Developer / Cloud & DevOps Specialist. AWS, cloud infrastructure and DevOps. Green halftone portrait of Bhumit on the right." />
+<img src="./assets/hero.svg" width="100%" alt="Samit Raj Bhasneiya — Full Stack Software Developer | DevOps | AI | RAG." />
 
 ## About me
 
-> I build web applications and the cloud infrastructure that keeps them running.
+I’m **Samit Raj Bhasneiya**, a Full Stack Software Developer with **2+ years of experience** building scalable web applications. I work with JavaScript, TypeScript, React.js, Node.js, and MySQL, and have experience with REST APIs, authentication, database optimization, AWS deployments, and AI applications using RAG.
 
-I’m a **Full-Stack Developer and Cloud & DevOps Specialist at Micro Technologies** with **3+ years of experience**. I work from the React or Next.js interface through the Node.js API, then handle infrastructure provisioning, releases, and production monitoring.
+**Full Stack Software Developer · Micro Technologies · March 2024–Present**
 
-- **On AWS**, I’ve deployed containerized and serverless workloads with ECS, EKS, and Lambda, configured CloudFront and Route 53, and set up CloudWatch alerts.
-- **For web and mobile releases**, I use Pulumi for infrastructure as code, Google Cloud Build to automate mobile builds and tests, and Railway for backend deployments.
-- **For content-driven products**, I build Payload CMS collections, access controls, and REST or GraphQL APIs, with S3 for media and Next.js for the frontend.
+- Develop and maintain full-stack applications with React.js, TypeScript, Next.js, Node.js, and Express.js.
+- Build microservices, REST APIs, JWT authentication, and role-based access control.
+- Improve backend performance with Redis caching and database query optimization.
+- Use Docker, GitHub Actions, Bitbucket Pipelines, and Pulumi for builds, testing, and infrastructure.
+- Deploy applications on AWS and work with cross-functional teams in Agile environments.
+- Apply RAG to generate AI responses from relevant external knowledge sources.
 
-[LinkedIn](https://linkedin.com/in/bhasneiya) · [Email](mailto:rajbobby594@gmail.com) · [WhatsApp](https://wa.me/917898575180) · [Instagram](https://instagram.com/bobbyyy_80)
+[LinkedIn](https://linkedin.com/in/samit-raj) · [Email](mailto:sunnybhasneiya@gmail.com) · Phone: +91 6266 197 698
 
-<img src="./assets/work.svg" width="100%" alt="Selected work" />
+<img src="./assets/work.svg" width="100%" alt="Selected projects" />
 
-<p align="center">
-  <img src="./assets/aws.svg" width="49%" alt="AWS deployments — container and serverless workloads, delivery, caching and CloudWatch alerts." />
-  <img src="./assets/releases.svg" width="49%" alt="Web and mobile releases — infrastructure provisioning with Pulumi, mobile builds with Google Cloud Build and backend releases on Railway." />
-</p>
+## Selected projects
 
-<p align="center">
-  <img src="./assets/cms.svg" width="49%" alt="Payload CMS applications — collections, access control and hooks, REST and GraphQL APIs, React and Next.js frontends, and S3 media storage." />
-  <img src="./assets/seo.svg" width="49%" alt="Organic search growth — technical SEO, keyword research, WordPress and analytics." />
-</p>
+### EasyGo Cars Rentals — Full-Stack Car Rental Platform
 
-<img src="./assets/impact.svg" width="100%" alt="30% less deployment time and 40% more organic traffic." />
+Car rental and travel booking platform for browsing listings, submitting booking requests, and completing digital transactions. Includes structured booking, employee, and KYC workflows, Razorpay payments, and an operations dashboard.
 
-- **30% less deployment time** through Docker, Google Cloud Build, and cloud automation.
-- **40% more organic traffic** on client sites through technical SEO and on-page and off-page optimization.
-- **Fewer manual deployment errors** by automating provisioning with Pulumi.
+**Tech:** Next.js, React.js, TypeScript, Tailwind CSS, Material UI, Node.js, Express.js, MySQL, JWT, Razorpay API, Webhooks
 
-## Tools I’ve used in production work
+### SmartLearn — Online Course Marketplace
 
-| Area | Tools | How I’ve used them |
-| --- | --- | --- |
-| **Cloud infrastructure** | <img src="./assets/tools/aws.svg" width="28" height="28" alt="AWS" /> <img src="./assets/tools/gcp.svg" width="28" height="28" alt="Google Cloud" /> <img src="./assets/tools/pulumi.svg" width="28" height="28" alt="Pulumi" /><br />AWS · Google Cloud · Pulumi | Hosted AWS workloads, provisioned infrastructure with Pulumi, and automated mobile build pipelines with Google Cloud Build. |
-| **Containers & CI/CD** | <img src="./assets/tools/docker.svg" width="28" height="28" alt="Docker" /> <img src="./assets/tools/kubernetes.svg" width="28" height="28" alt="Kubernetes" /> <img src="./assets/tools/github-actions.svg" width="28" height="28" alt="GitHub Actions" /><br />Docker · Kubernetes · GitHub Actions | Packaged services with Docker, managed Kubernetes workloads on EKS, and automated builds and releases. |
-| **Full-stack engineering** | <img src="./assets/tools/nextjs.svg" width="28" height="28" alt="Next.js" /> <img src="./assets/tools/react.svg" width="28" height="28" alt="React" /> <img src="./assets/tools/typescript.svg" width="28" height="28" alt="TypeScript" /> <img src="./assets/tools/nodejs.svg" width="28" height="28" alt="Node.js" /><br />Next.js · React · TypeScript · Node.js | Built React and Next.js interfaces in TypeScript and developed Node.js applications and APIs. |
-| **Data & caching** | <img src="./assets/tools/postgresql.svg" width="28" height="28" alt="PostgreSQL" /> <img src="./assets/tools/redis.svg" width="28" height="28" alt="Redis" /><br />PostgreSQL · Redis | Worked with PostgreSQL and used Redis through ElastiCache to cache application data. |
+MERN-stack e-learning platform with role-based dashboards for students, instructors, and administrators; supports course discovery, enrollment, and profile management.
 
-<img src="./assets/stack.svg" width="100%" alt="Technical stack — AWS including ECS, EKS, EC2, Lambda, ECR, S3, CloudFront, Route 53, API Gateway, CloudWatch, IAM, Amplify and AWS Health. Pulumi, Docker, Git, GitHub, Google Cloud Build and Railway. React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Node.js, Express.js, Payload CMS, WordPress, REST and GraphQL. PostgreSQL, MySQL, Oracle, MongoDB, Redis, RDS and ElastiCache." />
+**Tech:** Microservices, RabbitMQ, API Gateway, React.js, JavaScript, Node.js, Express.js, MongoDB, REST APIs, JWT, Tailwind CSS
 
-<a href="mailto:rajbobby594@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Let’s work together — email rajbobby594@gmail.com" /></a>
+### MP ShikshaSetu — School Management System
+
+School management platform for attendance, academic records, activities, and events, with role-based access and automated notifications.
+
+**Tech:** React.js, JavaScript, Node.js, Express.js, MySQL, REST APIs, JWT, Tailwind CSS, Twilio
+
+### PepTech Time — Digital News Website & Mobile App
+
+Digital news platform for articles, video stories, and live TV across web and mobile. Payload CMS manages content and provides APIs for the mobile app.
+
+**Tech:** Next.js, React, TypeScript, Node.js, Payload CMS
+
+### StayNest — Hotel Reservation Platform
+
+Hotel booking application with separate admin and user modules, responsive room browsing and booking, and room availability management.
+
+**Tech:** React.js, JavaScript, HTML, CSS, Bootstrap, Node.js, Express.js, REST APIs, JWT, MongoDB, role-based access control, protected routing, Stripe
+
+### Shopzy — Online Shopping Platform
+
+Multi-vendor shopping platform with admin, retailer, and customer modules, retailer and category management, sales tracking, and online checkout.
+
+**Tech:** React.js, Next.js, Tailwind CSS, Node.js, Express.js, WebSockets, MySQL, JWT, Razorpay
+
+## Technical skills
+
+- **Languages:** JavaScript, TypeScript, HTML, CSS
+- **Frontend:** React.js, Next.js, Redux, Context API, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs, microservices, JWT, SSO
+- **Databases & caching:** MySQL, PostgreSQL, MongoDB, Redis, DynamoDB
+- **Cloud & DevOps:** AWS (EC2, S3, ELB, RDS, ECR, ECS, Lambda, Amplify, CloudFront, CloudWatch), Docker, Kubernetes, Linux, Nginx, Pulumi
+- **CI/CD & version control:** Git, GitHub, GitHub Actions, GitLab CI, Bitbucket
+- **AI:** LLMs, RAG, LangChain, AI agents, prompt engineering, generative AI
+- **Messaging & streaming:** Kafka, RabbitMQ, BullMQ, WebSocket
+- **Testing & tools:** Postman, Swagger, Thunder Client, Agile, Scrum
+- **Deployment:** Vercel, Netlify, Render, Railway, Aiven.io
+- **SEO:** Technical SEO, web performance optimization, Google Analytics, metadata, search engine indexing
+
+<img src="./assets/stack.svg" width="100%" alt="Technical skills across software development, AWS and DevOps, AI and RAG, messaging, databases, deployment, and SEO." />
+
+## Education
+
+**Master of Computer Applications (MCA)** · Bhabha University, Bhopal, India
+
+<a href="mailto:sunnybhasneiya@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Contact Samit Raj Bhasneiya at sunnybhasneiya@gmail.com" /></a>

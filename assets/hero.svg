@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="322" viewBox="0 0 920 322" font-family="monospace" role="img" aria-labelledby="title desc">
-  <title id="title">Bhumit Bhasneiya</title>
-  <desc id="desc">Full Stack Software Developer and Cloud &amp; DevOps Specialist. AWS, Pulumi, Docker, CI/CD. Green halftone portrait of Bhumit on the right.</desc>
+  <title id="title">Samit Raj Bhasneiya</title>
+  <desc id="desc">Full Stack Software Developer working with JavaScript, TypeScript, React.js, Node.js, DevOps, AI, and RAG. Portrait illustration on the right.</desc>
   <defs>
     <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
       <path d="M16 0H0V16" fill="none" stroke="#254536"/>
@@ -12,14 +12,14 @@
   <circle cx="25" cy="25" r="5" fill="#fb8c80"/>
   <circle cx="43" cy="25" r="5" fill="#f1c468"/>
   <circle cx="61" cy="25" r="5" fill="#70f5a3"/>
-  <text x="83" y="31" fill="#a9beb3" font-size="16">bhumit@github:~</text>
+  <text x="83" y="31" fill="#a9beb3" font-size="16">samit@github:~</text>
   <text x="34" y="101" fill="#70f5a3" font-size="18">$ whoami</text>
-  <text x="32" y="154" fill="#e5faee" font-size="44" font-weight="700">Bhumit Bhasneiya</text>
+  <text x="32" y="154" fill="#e5faee" font-size="38" font-weight="700">Samit Raj Bhasneiya</text>
   <g fill="#c4dbce" font-size="22">
     <text x="34" y="199">Full Stack Software Developer</text>
-    <text x="34" y="232">Cloud &amp; DevOps Specialist</text>
+    <text x="34" y="232">DevOps · AI · RAG</text>
   </g>
-  <text x="34" y="279" fill="#70f5a3" font-size="18">AWS / Pulumi / Docker / CI/CD</text>
+  <text x="34" y="279" fill="#70f5a3" font-size="18">JavaScript / React.js / Node.js / RAG</text>
   <g aria-hidden="true">
     <rect x="620" y="51" width="292" height="269" fill="url(#grid)"/>
     <path d="M620 66V305" stroke="#294737"/>
