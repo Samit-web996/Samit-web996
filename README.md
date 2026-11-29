@@ -55,6 +55,28 @@ Multi-vendor shopping platform with admin, retailer, and customer modules, retai
 
 **Tech:** React.js, Next.js, Tailwind CSS, Node.js, Express.js, WebSockets, MySQL, JWT, Razorpay
 
+## Tools I've used in production work
+
+<table>
+  <tr>
+    <td align="center"><img src="./assets/tools/aws.svg" width="36" height="36" alt="AWS logo"/><br/>AWS</td>
+    <td align="center"><img src="./assets/tools/docker.svg" width="36" height="36" alt="Docker logo"/><br/>Docker</td>
+    <td align="center"><img src="./assets/tools/kubernetes.svg" width="36" height="36" alt="Kubernetes logo"/><br/>Kubernetes</td>
+    <td align="center"><img src="./assets/tools/pulumi.svg" width="36" height="36" alt="Pulumi logo"/><br/>Pulumi</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./assets/tools/react.svg" width="36" height="36" alt="React logo"/><br/>React</td>
+    <td align="center"><img src="./assets/tools/nextjs.svg" width="36" height="36" alt="Next.js logo"/><br/>Next.js</td>
+    <td align="center"><img src="./assets/tools/nodejs.svg" width="36" height="36" alt="Node.js logo"/><br/>Node.js</td>
+    <td align="center"><img src="./assets/tools/typescript.svg" width="36" height="36" alt="TypeScript logo"/><br/>TypeScript</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./assets/tools/postgresql.svg" width="36" height="36" alt="PostgreSQL logo"/><br/>PostgreSQL</td>
+    <td align="center"><img src="./assets/tools/redis.svg" width="36" height="36" alt="Redis logo"/><br/>Redis</td>
+    <td align="center"><img src="./assets/tools/github-actions.svg" width="36" height="36" alt="GitHub Actions logo"/><br/>GitHub Actions</td>
+    <td></td>
+  </tr>
+</table>
 ## Technical skills
 
 - **Languages:** JavaScript, TypeScript, HTML, CSS
