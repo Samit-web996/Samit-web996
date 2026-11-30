@@ -2,7 +2,7 @@ name: Scheduled profile check
 
 'on':
   schedule:
-    - cron: '43 3,11,19 * * *'
+    - cron: '43 3 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -67,5 +67,5 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --author="Samit Raj <${PROFILE_OWNER_ID}+${PROFILE_OWNER}@users.noreply.github.com>" -m "Record automated profile check"
+          git commit --author="Samit Raj <${PROFILE_OWNER_ID}+${PROFILE_OWNER}@users.noreply.github.com>" -m "Record daily profile check"
           git push origin "HEAD:${GITHUB_REF_NAME}"
