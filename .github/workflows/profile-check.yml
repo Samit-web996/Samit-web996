@@ -2,7 +2,7 @@ name: Scheduled profile check
 
 'on':
   schedule:
-    - cron: '43 3 * * *'
+    - cron: '43 0,5,10,15,20 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -47,10 +47,10 @@ jobs:
                   ET.parse(path)
 
           now = datetime.now(ZoneInfo("Asia/Kolkata"))
-          slot = (now.hour // 8) * 8
+          check_time = now.strftime("%Y-%m-%d %H:%M IST")
           Path(".github/profile-check.md").write_text(
               "# Automated profile check\n\n"
-              f"- Last successful check window (IST): {now.date()}, {slot:02}:00–{slot + 7:02}:59\n"
+              f"- Last successful check (IST): {check_time}\n"
               f"- README image references checked: {len(assets)}\n"
               "- Results: all referenced files exist and SVGs parse.\n",
               encoding="utf-8",
