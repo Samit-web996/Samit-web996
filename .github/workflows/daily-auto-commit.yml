@@ -1,0 +1,58 @@
+name: Daily auto commit
+
+'on':
+  schedule:
+    # Run every 4 hours and 48 minutes, including across midnight (UTC).
+    - cron: '17 0 * * *'
+    - cron: '5 5 * * *'
+    - cron: '53 9 * * *'
+    - cron: '41 14 * * *'
+    - cron: '29 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-auto-commit
+  cancel-in-progress: false
+
+jobs:
+  commit-heartbeat:
+    if: github.repository == 'Samit-web996/Samit-web996' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Configure commit identity
+        run: |
+          git config user.name 'Samit Raj'
+          git config user.email '223610167+Samit-web996@users.noreply.github.com'
+
+      - name: Append and push heartbeat
+        shell: bash
+        run: |
+          log_file=.github/heartbeat.log
+          if [[ -f "$log_file" ]] && grep -q "^Run ${GITHUB_RUN_NUMBER} | " "$log_file"; then
+            exit 0
+          fi
+
+          timestamp=$(date +%s)
+          utc=$(date -u -d "@$timestamp" '+%Y-%m-%d %H:%M:%S UTC')
+          ist=$(TZ=Asia/Kolkata date -d "@$timestamp" '+%Y-%m-%d %H:%M:%S IST')
+          printf 'Run %s | %s | %s\n' "$GITHUB_RUN_NUMBER" "$utc" "$ist" >> "$log_file"
+          git add -- "$log_file"
+          git commit -m 'chore: automated daily sync [skip ci]'
+
+          # Retry if another workflow or contributor updates main first.
+          for attempt in 1 2; do
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          git push origin HEAD:refs/heads/main
