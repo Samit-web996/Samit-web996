@@ -1,13 +1,7 @@
-name: Scheduled profile check
+name: Profile check
 
 'on':
-  schedule:
-    - cron: '43 0,5,10,15,20 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/profile-check.yml'
 
 permissions:
   contents: write
